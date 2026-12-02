@@ -1,11 +1,10 @@
 <h1 align="center">Hi 👋, I'm Sara Beslic</h1>
-<h3 align="center">Game and web development student currently working on university projects</h3>
+<h3 align="center">Game and web development student and full-time developer </h3>
 <img align="right"  alt=codingCat" style="border: 1px solid black; border-radius: 10px;" width="300" src="https://i.giphy.com/ptqAPgghLtHOa0SLJS.webp">
 <br>
 
 
-- 🔭 I’m working on **Uni group project 1 : console based game, project 2: pokemon set data website**
-- 🌱 I’m currently learning **C fundamentals, data structures and software engineering**
+- 🔭 I’m working on private Unity game project
 
 - 📫 How to reach me **sarabeslic52@gmail.com**
 
